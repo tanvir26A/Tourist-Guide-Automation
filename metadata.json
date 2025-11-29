@@ -1,0 +1,5 @@
+{
+  "name": "Tourist Guide Automation",
+  "description": "Generates a detailed travel guide including history, language tips, and fun facts for any country.",
+  "requestFramePermissions": []
+}
